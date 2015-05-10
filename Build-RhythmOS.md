@@ -28,7 +28,7 @@ Rhythmos can be simulated with QEMU a couple of different ways:
 
 1. Using QEMU as the bootloader. Pass QEMU the built kernel image `src/kernel.img` and the file system image `src/filesystem.img`.
 ```
-$ qemu -kernel src/kernel.img -initrd src/filesystem.img
+$ qemu-system-i386  -kernel src/kernel.img -initrd src/filesystem.img # runing rhythoms
 ```
 
 2. Build a bootable floppy image that uses grub as the bootloader. There is a one already created for you in the source tree. Just pass QEMU the floppy image: directly use the command below.
@@ -41,3 +41,5 @@ To regenerate the `grub.img` because the ramdisk and/or the the kernel image was
 ```
 $ make grub.img
 ```
+
+
